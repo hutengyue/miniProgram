@@ -3,7 +3,7 @@
   "navigationBarTitleText": "品牌故事",
   "navigationBarBackgroundColor": "#0A0A0A",
   "navigationBarTextStyle": "white",
-  "backgroundColor": "#FFFFFF",
+  "backgroundColor": "#0A0A0A",
   "enableShareAppMessage": true,
   "enableShareTimeline": true,
   "usingComponents": {

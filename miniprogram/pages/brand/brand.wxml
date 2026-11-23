@@ -8,6 +8,51 @@
         <image class="edge-img {{loadedImages[sec.image] ? 'img-loaded' : ''}}" src="{{sec.image}}" mode="widthFix" lazy-load="true" show-menu-by-longpress="{{true}}" bindload="onImgLoad" binderror="onImgError" data-src="{{sec.image}}"></image>
       </view>
 
+      <!-- Logo 展示（扁长横条） -->
+      <view wx:elif="{{sec.type === 'logo'}}" class="sec sec-logo">
+        <image class="brand-logo {{loadedImages[sec.image] ? 'img-loaded' : ''}}" src="{{sec.image}}" mode="aspectFill" lazy-load="true" show-menu-by-longpress="{{true}}" bindload="onImgLoad" binderror="onImgError" data-src="{{sec.image}}"></image>
+      </view>
+
+      <!-- Hero 文案 -->
+      <view wx:elif="{{sec.type === 'heroText'}}" class="sec sec-hero-text">
+        <view class="ht-title" wx:for="{{sec.titleLines}}" wx:key="*this">{{item}}</view>
+        <view class="ht-block" wx:for="{{sec.blocks}}" wx:key="index" wx:for-item="block">
+          <view class="ht-line" wx:for="{{block}}" wx:key="*this">{{item}}</view>
+        </view>
+        <view class="ht-tagline">{{sec.tagline}}</view>
+      </view>
+
+      <!-- 品牌简介（纯黑极简） -->
+      <view wx:elif="{{sec.type === 'introCard'}}" class="sec sec-intro">
+        <view class="intro-head">
+          <view class="intro-title">{{sec.title}}</view>
+          <view class="intro-subtitle">{{sec.subtitle}}</view>
+          <view class="intro-line"></view>
+        </view>
+        <view class="intro-body">
+          <view class="intro-para" wx:for="{{sec.paragraphs}}" wx:key="*this">{{item}}</view>
+        </view>
+      </view>
+
+      <!-- 品牌历程：左右交错时间轴 -->
+      <view wx:elif="{{sec.type === 'history'}}" class="sec sec-history">
+        <view class="sec-header">
+          <view class="sec-title">{{sec.title}}</view>
+          <view class="sec-subtitle">{{sec.subtitle}}</view>
+          <view class="sec-line"></view>
+        </view>
+        <view class="history-list">
+          <view class="history-item {{index % 2 === 1 ? 'is-left' : 'is-right'}}" wx:for="{{sec.items}}" wx:key="year" wx:for-item="hi">
+            <view class="hi-dot"></view>
+            <view class="hi-content">
+              <view class="hi-year">{{hi.year}}</view>
+              <image class="hi-img {{loadedImages[hi.image] ? 'img-loaded' : ''}}" src="{{hi.image}}" mode="aspectFill" lazy-load="true" show-menu-by-longpress="{{true}}" bindload="onImgLoad" binderror="onImgError" data-src="{{hi.image}}"></image>
+              <view class="hi-text">{{hi.text}}</view>
+            </view>
+          </view>
+        </view>
+      </view>
+
       <!-- Section 通用 (标题+正文/时间轴+可选图) -->
       <view wx:elif="{{sec.type === 'section'}}" class="sec sec-section">
         <view class="sec-header">

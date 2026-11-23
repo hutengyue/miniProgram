@@ -1,7 +1,8 @@
+/* ============ Page：黑金暗色基底 ============ */
 .brand-page {
   width: 100%;
   min-height: 100vh;
-  background-color: #FFFFFF;
+  background-color: #0A0A0A;
 }
 
 .brand-scroll {
@@ -56,12 +57,12 @@
 .hero-mono-line {
   width: 48rpx;
   height: 1rpx;
-  background: rgba(255, 255, 255, 0.5);
+  background: rgba(230, 203, 134, 0.5);
 }
 
 .hero-mono-text {
   font-size: 16rpx;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(230, 203, 134, 0.6);
   letter-spacing: 6rpx;
 }
 
@@ -74,15 +75,16 @@
 }
 
 .quote-title {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 40rpx;
   font-weight: 500;
-  color: #1A1A1A;
+  color: #F2E9D8;
   letter-spacing: 8rpx;
 }
 
 .quote-subtitle {
   font-size: 20rpx;
-  color: #AAAAAA;
+  color: rgba(201, 169, 98, 0.75);
   letter-spacing: 10rpx;
   margin-top: 24rpx;
 }
@@ -90,7 +92,7 @@
 .quote-divider {
   width: 60rpx;
   height: 1rpx;
-  background: #CCCCCC;
+  background: linear-gradient(90deg, rgba(201, 169, 98, 0), #C9A962, rgba(201, 169, 98, 0));
   margin: 64rpx 0 64rpx;
 }
 
@@ -102,8 +104,9 @@
 }
 
 .quote-line {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 26rpx;
-  color: #333333;
+  color: rgba(255, 255, 255, 0.75);
   letter-spacing: 3rpx;
   text-align: center;
 }
@@ -118,7 +121,7 @@
 
 .text-para {
   font-size: 24rpx;
-  color: #777777;
+  color: rgba(255, 255, 255, 0.55);
   line-height: 2.2;
   letter-spacing: 1rpx;
   text-align: center;
@@ -128,14 +131,14 @@
 .text-brand-line {
   margin-top: 48rpx;
   font-size: 20rpx;
-  color: #AAAAAA;
+  color: rgba(201, 169, 98, 0.75);
   letter-spacing: 6rpx;
 }
 
 .text-end-line {
   margin-top: 20rpx;
   font-size: 18rpx;
-  color: #CCCCCC;
+  color: rgba(255, 255, 255, 0.3);
   letter-spacing: 8rpx;
 }
 
@@ -189,31 +192,33 @@
 }
 
 .sec-num {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 20rpx;
-  color: #CCCCCC;
+  color: rgba(201, 169, 98, 0.75);
   letter-spacing: 4rpx;
   font-weight: 300;
   margin-bottom: 16rpx;
 }
 
 .sec-title {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 40rpx;
   font-weight: 500;
-  color: #1A1A1A;
+  color: #F2E9D8;
   letter-spacing: 8rpx;
 }
 
 .sec-subtitle {
   font-size: 18rpx;
-  color: #BBBBBB;
+  color: rgba(201, 169, 98, 0.6);
   letter-spacing: 10rpx;
   margin-top: 20rpx;
 }
 
 .sec-line {
   width: 60rpx;
-  height: 1rpx;
-  background: #D0D0D0;
+  height: 2rpx;
+  background: linear-gradient(90deg, rgba(201, 169, 98, 0), #C9A962, rgba(201, 169, 98, 0));
   margin-top: 40rpx;
 }
 
@@ -227,7 +232,7 @@
 
 .sec-para {
   font-size: 25rpx;
-  color: #555555;
+  color: rgba(255, 255, 255, 0.6);
   line-height: 2;
   letter-spacing: 0.5rpx;
   text-align: justify;
@@ -262,7 +267,7 @@
   top: 8rpx;
   bottom: 8rpx;
   width: 1rpx;
-  background: #E5E5E5;
+  background: rgba(201, 169, 98, 0.25);
 }
 
 .timeline-item {
@@ -281,20 +286,22 @@
   width: 14rpx;
   height: 14rpx;
   border-radius: 50%;
-  background: #1A1A1A;
+  background: linear-gradient(135deg, #E6CB86, #AE8B4A);
+  box-shadow: 0 0 12rpx rgba(201, 169, 98, 0.5);
 }
 
 .tl-year {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 26rpx;
   font-weight: 600;
-  color: #1A1A1A;
+  color: #E8D5A4;
   letter-spacing: 2rpx;
   margin-bottom: 10rpx;
 }
 
 .tl-text {
   font-size: 23rpx;
-  color: #777777;
+  color: rgba(255, 255, 255, 0.55);
   line-height: 1.9;
   letter-spacing: 0.3rpx;
 }
@@ -307,12 +314,14 @@
   align-items: center;
 }
 
+/* 二维码卡片：白底保证扫码，金框提升质感 */
 .contact-qr-wrap {
   width: 520rpx;
   padding: 20rpx;
-  border-radius: 16rpx;
-  border: 1rpx solid #EEEEEE;
-  box-shadow: 0 2rpx 20rpx rgba(0, 0, 0, 0.04);
+  border-radius: 12rpx;
+  border: 1rpx solid rgba(201, 169, 98, 0.4);
+  background: #FFFFFF;
+  box-shadow: 0 0 32rpx rgba(201, 169, 98, 0.12);
   margin-bottom: 72rpx;
   box-sizing: border-box;
 }
@@ -337,15 +346,16 @@
 }
 
 .contact-phone-num {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 32rpx;
   font-weight: 500;
-  color: #1A1A1A;
+  color: #F2E9D8;
   letter-spacing: 2rpx;
 }
 
 .contact-call-icon {
   font-size: 40rpx;
-  color: #1A1A1A;
+  color: #E6CB86;
 }
 
 /* ============ Social 社媒二维码 ============ */
@@ -376,9 +386,9 @@
   height: 280rpx;
   padding: 16rpx;
   background: #FFFFFF;
-  border-radius: 16rpx;
-  border: 1rpx solid #EEEEEE;
-  box-shadow: 0 2rpx 16rpx rgba(0, 0, 0, 0.04);
+  border-radius: 12rpx;
+  border: 1rpx solid rgba(201, 169, 98, 0.4);
+  box-shadow: 0 0 24rpx rgba(201, 169, 98, 0.1);
 }
 
 .social-qr {
@@ -395,23 +405,24 @@
 }
 
 .social-name {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 26rpx;
   font-weight: 500;
-  color: #1A1A1A;
+  color: rgba(255, 255, 255, 0.85);
   letter-spacing: 4rpx;
   margin-top: 28rpx;
 }
 
 .social-handle {
   font-size: 20rpx;
-  color: #BBBBBB;
+  color: rgba(255, 255, 255, 0.35);
   letter-spacing: 1rpx;
   margin-top: 8rpx;
 }
 
 .social-long-press {
   font-size: 18rpx;
-  color: #CCCCCC;
+  color: rgba(255, 255, 255, 0.25);
   letter-spacing: 1rpx;
   margin-top: 20rpx;
 }
@@ -419,4 +430,205 @@
 /* ============ Bottom ============ */
 .brand-bottom-space {
   height: 240rpx;
+}
+
+/* ============ Logo 展示 ============ */
+.sec-logo {
+  display: flex;
+  justify-content: center;
+  padding: 56rpx 64rpx 8rpx;
+}
+
+.brand-logo {
+  width: 100%;
+  max-width: 560rpx;
+  height: 330rpx;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+
+.brand-logo.img-loaded {
+  opacity: 1;
+}
+
+/* ============ Hero 文案 ============ */
+.sec-hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64rpx 48rpx 32rpx;
+}
+
+.ht-title {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 44rpx;
+  font-weight: 600;
+  color: #F2E9D8;
+  letter-spacing: 8rpx;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.ht-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40rpx;
+}
+
+.ht-line {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.65);
+  letter-spacing: 3rpx;
+  line-height: 2;
+  text-align: center;
+}
+
+.ht-tagline {
+  margin-top: 48rpx;
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 28rpx;
+  color: #E6CB86;
+  letter-spacing: 6rpx;
+  text-align: center;
+}
+
+/* ============ 品牌简介（纯黑极简） ============ */
+.sec-intro {
+  padding: 48rpx 40rpx 16rpx;
+}
+
+.intro-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 0 28rpx;
+}
+
+.intro-title {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #F2E9D8;
+  letter-spacing: 8rpx;
+  padding-left: 8rpx;
+}
+
+.intro-subtitle {
+  margin-top: 12rpx;
+  font-size: 18rpx;
+  color: rgba(201, 169, 98, 0.75);
+  letter-spacing: 6rpx;
+}
+
+.intro-line {
+  width: 48rpx;
+  height: 2rpx;
+  background: linear-gradient(90deg, rgba(201, 169, 98, 0), #C9A962, rgba(201, 169, 98, 0));
+  margin-top: 20rpx;
+}
+
+.intro-body {
+  padding: 16rpx 24rpx 32rpx;
+}
+
+.intro-para {
+  font-size: 25rpx;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 2;
+  letter-spacing: 1rpx;
+  text-align: justify;
+  text-indent: 2em;
+  margin-bottom: 20rpx;
+}
+
+.intro-para:last-child {
+  margin-bottom: 0;
+}
+
+/* ============ 品牌历程：左右交错时间轴 ============ */
+.sec-history {
+  padding: 56rpx 32rpx 20rpx;
+}
+
+.history-list {
+  position: relative;
+}
+
+/* 中央金色轴线 */
+.history-list::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 8rpx;
+  bottom: 8rpx;
+  width: 1rpx;
+  background: linear-gradient(180deg, rgba(201, 169, 98, 0), rgba(201, 169, 98, 0.5) 4%, rgba(201, 169, 98, 0.5) 96%, rgba(201, 169, 98, 0));
+}
+
+.history-item {
+  position: relative;
+  margin-bottom: 36rpx;
+}
+
+.history-item:last-child {
+  margin-bottom: 24rpx;
+}
+
+.hi-dot {
+  position: absolute;
+  left: 50%;
+  top: 10rpx;
+  transform: translateX(-50%);
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #E6CB86, #AE8B4A);
+  box-shadow: 0 0 10rpx rgba(201, 169, 98, 0.6);
+  z-index: 2;
+}
+
+.hi-content {
+  width: calc(50% - 36rpx);
+  box-sizing: border-box;
+}
+
+.history-item.is-right .hi-content {
+  margin-left: calc(50% + 36rpx);
+}
+
+.hi-year {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #E8D5A4;
+  letter-spacing: 4rpx;
+  margin-bottom: 12rpx;
+}
+
+.hi-img {
+  width: 100%;
+  height: 220rpx;
+  display: block;
+  background: #141414;
+  border-radius: 4rpx;
+  box-sizing: border-box;
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+
+.hi-img.img-loaded {
+  opacity: 1;
+}
+
+.hi-text {
+  margin-top: 10rpx;
+  font-size: 23rpx;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.8;
+  letter-spacing: 1rpx;
 }

@@ -39,7 +39,14 @@
     <!-- ========== 产品模块：小区分组 → 房间卡片（显示房间名） ========== -->
     <view class="module-view" wx:elif="{{activeModule === 'product'}}">
       <view class="product-group" wx:for="{{productGroups}}" wx:key="id" wx:for-item="group">
-        <view class="product-group-name">{{group.name}}</view>
+        <view class="product-group-head">
+          <view class="head-line head-line-left"></view>
+          <view class="head-center">
+            <view class="product-group-name">{{group.name}}</view>
+            <view class="product-group-en">COLLECTION</view>
+          </view>
+          <view class="head-line head-line-right"></view>
+        </view>
         <view class="product-grid">
           <view class="product-item" wx:for="{{group.products}}" wx:key="id"
             data-id="{{item.id}}" bindtap="onRoomTap" hover-class="room-hover">
@@ -68,6 +75,7 @@
         </view>
       </view>
       <view class="cases-empty" wx:if="{{videos.length === 0}}">
+        <view class="empty-line"></view>
         <text class="empty-text">未找到相关视频</text>
       </view>
     </view>

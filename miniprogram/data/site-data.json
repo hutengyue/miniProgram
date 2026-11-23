@@ -8,8 +8,45 @@
     "brandImage": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1200&q=80",
     "sections": [
       {
-        "type": "fullImage",
-        "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/brand.png"
+        "type": "logo",
+        "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/logo.jpg"
+      },
+      {
+        "type": "heroText",
+        "titleLines": ["卫浴方寸", "生活美学的自留地"],
+        "blocks": [
+          ["当标准化产品", "难以承载空间的质感表达", "高定便有了意义"],
+          ["一石一纹，皆是自然落笔", "一柜一镜，安放日常诗意"]
+        ],
+        "tagline": "HESEINT赫世-定制卫浴"
+      },
+      {
+        "type": "introCard",
+        "title": "品牌简介",
+        "subtitle": "BRAND INTRODUCTION",
+        "paragraphs": [
+          "赫世浴室柜，扎根台州卫浴供应链，是集研发、开模、生产、定制于一体的高端浴室柜工厂品牌。",
+          "以天然奢石、岩板为核心台面，主打原石质感浴室柜，涵盖蓝水晶、玫瑰玉、宝格丽黑紫、卡里冰玉、罗马洞石等稀缺石材。",
+          "柜体可选多层实木、蜂窝铝烤漆、肤感免漆等防潮方案，配套智能背光镜、除雾镜、开放格镜柜、侧边收纳柜。",
+          "坚守原石匠心，打磨耐用好质的高定浴室柜，为设计师与业主落地理想卫浴。"
+        ]
+      },
+      {
+        "type": "history",
+        "title": "品牌历程",
+        "subtitle": "BRAND HISTORY",
+        "items": [
+          { "year": "2017年", "text": "于台州成立，开启卫浴柜制造业启航", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2017.jpg" },
+          { "year": "2018年", "text": "规范生产流程，搭建稳定供应链，夯实基础产能", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2018.jpg" },
+          { "year": "2019年", "text": "拓展家装、工程渠道，初步接触岩板台面加工", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2019.jpg" },
+          { "year": "2020年", "text": "迭代柜体防潮工艺，完善智能镜配套体系", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2020.jpg" },
+          { "year": "2021年", "text": "增配石材加工设备，积累岩板无缝、异形加工经验", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2021.jpg" },
+          { "year": "2022年", "text": "对接设计师，调研高端私宅奢石卫浴需求", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2022.jpg" },
+          { "year": "2023年", "text": "组建研发团队，攻坚奢石加工与一体台面工艺", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2023.jpg" },
+          { "year": "2024年", "text": "申报产品专利，布局赫世商标，研发奢石高定产品", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2024.jpg" },
+          { "year": "2025年", "text": "商标注册证赫世，品牌正式落地，主打奢石浴室柜定制", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2025.jpg" },
+          { "year": "2026年", "text": "启动线上媒介传播，线上赋能线下定制业务", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2026.jpg" }
+        ]
       },
       {
         "type": "section",
