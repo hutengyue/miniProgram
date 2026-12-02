@@ -13,10 +13,20 @@
       },
       {
         "type": "heroText",
-        "titleLines": ["卫浴方寸", "生活美学的自留地"],
+        "titleLines": [
+          "卫浴方寸",
+          "生活美学的自留地"
+        ],
         "blocks": [
-          ["当标准化产品", "难以承载空间的质感表达", "高定便有了意义"],
-          ["一石一纹，皆是自然落笔", "一柜一镜，安放日常诗意"]
+          [
+            "当标准化产品",
+            "难以承载空间的质感表达",
+            "高定便有了意义"
+          ],
+          [
+            "一石一纹，皆是自然落笔",
+            "一柜一镜，安放日常诗意"
+          ]
         ],
         "tagline": "HESEINT赫世-定制卫浴"
       },
@@ -36,16 +46,56 @@
         "title": "品牌历程",
         "subtitle": "BRAND HISTORY",
         "items": [
-          { "year": "2017年", "text": "于台州成立，开启卫浴柜制造业启航", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2017.jpg" },
-          { "year": "2018年", "text": "规范生产流程，搭建稳定供应链，夯实基础产能", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2018.jpg" },
-          { "year": "2019年", "text": "拓展家装、工程渠道，初步接触岩板台面加工", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2019.jpg" },
-          { "year": "2020年", "text": "迭代柜体防潮工艺，完善智能镜配套体系", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2020.jpg" },
-          { "year": "2021年", "text": "增配石材加工设备，积累岩板无缝、异形加工经验", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2021.jpg" },
-          { "year": "2022年", "text": "对接设计师，调研高端私宅奢石卫浴需求", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2022.jpg" },
-          { "year": "2023年", "text": "组建研发团队，攻坚奢石加工与一体台面工艺", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2023.jpg" },
-          { "year": "2024年", "text": "申报产品专利，布局赫世商标，研发奢石高定产品", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2024.jpg" },
-          { "year": "2025年", "text": "商标注册证赫世，品牌正式落地，主打奢石浴室柜定制", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2025.jpg" },
-          { "year": "2026年", "text": "启动线上媒介传播，线上赋能线下定制业务", "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2026.jpg" }
+          {
+            "year": "2017年",
+            "text": "于台州成立，开启卫浴柜制造业启航",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2017.jpg"
+          },
+          {
+            "year": "2018年",
+            "text": "规范生产流程，搭建稳定供应链，夯实基础产能",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2018.jpg"
+          },
+          {
+            "year": "2019年",
+            "text": "拓展家装、工程渠道，初步接触岩板台面加工",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2019.jpg"
+          },
+          {
+            "year": "2020年",
+            "text": "迭代柜体防潮工艺，完善智能镜配套体系",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2020.jpg"
+          },
+          {
+            "year": "2021年",
+            "text": "增配石材加工设备，积累岩板无缝、异形加工经验",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2021.jpg"
+          },
+          {
+            "year": "2022年",
+            "text": "对接设计师，调研高端私宅奢石卫浴需求",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2022.jpg"
+          },
+          {
+            "year": "2023年",
+            "text": "组建研发团队，攻坚奢石加工与一体台面工艺",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2023.jpg"
+          },
+          {
+            "year": "2024年",
+            "text": "申报产品专利，布局赫世商标，研发奢石高定产品",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2024.jpg"
+          },
+          {
+            "year": "2025年",
+            "text": "商标注册证赫世，品牌正式落地，主打奢石浴室柜定制",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2025.jpg"
+          },
+          {
+            "year": "2026年",
+            "text": "启动线上媒介传播，线上赋能线下定制业务",
+            "image": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/品牌/2026.jpg"
+          }
         ]
       },
       {
@@ -90,6 +140,188 @@
   },
   "products": {
     "categories": [
+      {
+        "id": "qingshe",
+        "name": "轻奢风",
+        "expanded": false,
+        "bannerImage": "",
+        "products": [
+          {
+            "id": "qingshe-jingshuo",
+            "name": "景铄系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/视频（景铄系列).mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/视频（景铄系列).mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-moying",
+            "name": "墨影系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/视频（墨影系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/视频（墨影系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-mudi",
+            "name": "慕迪系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/视频（慕迪系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/视频（慕迪系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-ruilan",
+            "name": "瑞岚系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/视频（瑞岚系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/视频（瑞岚系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-songjian",
+            "name": "松涧系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/4.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/视频（松涧系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/视频（松涧系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-songyun",
+            "name": "宋韵系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/4.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/视频（宋韵系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/视频（宋韵系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-younuo",
+            "name": "优诺系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/视频（优诺系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/视频（优诺系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "qingshe-yusen",
+            "name": "屿森系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/视频（屿森系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/视频（屿森系列）.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laoqian",
+        "name": "老钱风",
+        "expanded": false,
+        "bannerImage": "",
+        "products": [
+          {
+            "id": "laoqian-longlin",
+            "name": "龙鳞系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/4.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/5.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/6.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/视频（龙鳞系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/视频（龙鳞系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "laoqian-runyu",
+            "name": "润玉系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/4.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/视频（润玉系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/视频（润玉系列）.mp4"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "zhonggu",
         "name": "中古风",
@@ -220,6 +452,112 @@
               {
                 "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/中古风/知屿系列/视频（知屿系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
                 "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/中古风/知屿系列/视频（知屿系列）.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fashi",
+        "name": "法式风",
+        "expanded": false,
+        "bannerImage": "",
+        "products": [
+          {
+            "id": "fashi-gongting",
+            "name": "宫廷系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/视频（宫廷系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/视频（宫廷系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "fashi-huicui",
+            "name": "荟萃系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/视频（荟萃系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/视频（荟萃系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "fashi-lishe",
+            "name": "丽舍系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/4.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/5.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/视频（丽舍系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/视频（丽舍系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "fashi-ludai",
+            "name": "璐黛系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/视频（璐黛系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/视频（璐黛系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "fashi-ruoti",
+            "name": "若缇系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/视频（若缇系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/视频（若缇系列）.mp4"
+              }
+            ]
+          },
+          {
+            "id": "fashi-yunjian",
+            "name": "云涧系列",
+            "images": [
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/3.jpg"
+            ],
+            "videos": [
+              {
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/视频（云涧系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/视频（云涧系列）.mp4"
               }
             ]
           }
@@ -369,294 +707,6 @@
         ]
       },
       {
-        "id": "jijian",
-        "name": "极简风",
-        "expanded": false,
-        "bannerImage": "",
-        "products": [
-          {
-            "id": "jijian-defu",
-            "name": "德芙系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/视频（德芙系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/视频（德芙系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-lange",
-            "name": "朗格系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/视频（朗格系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/视频（朗格系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-manyue",
-            "name": "满月系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/4.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/视频（满月系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/视频（满月系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-moer",
-            "name": "摩尔系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/4.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/视频（摩尔系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/视频（摩尔系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-tina",
-            "name": "缇娜系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/视频（缇娜系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/视频（缇娜系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-yafan",
-            "name": "雅梵系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/2.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/视频（雅梵系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/视频（雅梵系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-yien",
-            "name": "怡恩系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/4.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/视频（怡恩系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/视频（怡恩系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "jijian-zhimei",
-            "name": "至美系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/视频（至美系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/视频（至美系列）.mp4"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "fashi",
-        "name": "法式风",
-        "expanded": false,
-        "bannerImage": "",
-        "products": [
-          {
-            "id": "fashi-gongting",
-            "name": "宫廷系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/视频（宫廷系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/宫廷系列/视频（宫廷系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "fashi-huicui",
-            "name": "荟萃系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/视频（荟萃系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/荟萃系列/视频（荟萃系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "fashi-lishe",
-            "name": "丽舍系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/4.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/5.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/视频（丽舍系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/丽舍系列/视频（丽舍系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "fashi-ludai",
-            "name": "璐黛系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/视频（璐黛系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/璐黛系列/视频（璐黛系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "fashi-ruoti",
-            "name": "若缇系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/视频（若缇系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/若缇系列/视频（若缇系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "fashi-yunjian",
-            "name": "云涧系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/3.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/视频（云涧系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/法式风/云涧系列/视频（云涧系列）.mp4"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "laoqian",
-        "name": "老钱风",
-        "expanded": false,
-        "bannerImage": "",
-        "products": [
-          {
-            "id": "laoqian-longlin",
-            "name": "龙鳞系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/4.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/5.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/6.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/视频（龙鳞系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/龙鳞系列/视频（龙鳞系列）.mp4"
-              }
-            ]
-          },
-          {
-            "id": "laoqian-runyu",
-            "name": "润玉系列",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/4.jpg"
-            ],
-            "videos": [
-              {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/视频（润玉系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/老钱风/润玉系列/视频（润玉系列）.mp4"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "id": "yishu",
         "name": "艺术风",
         "expanded": false,
@@ -791,138 +841,138 @@
         ]
       },
       {
-        "id": "qingshe",
-        "name": "轻奢风",
+        "id": "jijian",
+        "name": "极简风",
         "expanded": false,
         "bannerImage": "",
         "products": [
           {
-            "id": "qingshe-jingshuo",
-            "name": "景铄系列",
+            "id": "jijian-defu",
+            "name": "德芙系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/3.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/视频（景铄系列).mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/景铄系列/视频（景铄系列).mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/视频（德芙系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/德芙系列/视频（德芙系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-moying",
-            "name": "墨影系列",
+            "id": "jijian-lange",
+            "name": "朗格系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/3.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/视频（墨影系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/墨影系列/视频（墨影系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/视频（朗格系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/朗格系列/视频（朗格系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-mudi",
-            "name": "慕迪系列",
+            "id": "jijian-manyue",
+            "name": "满月系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/4.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/视频（慕迪系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/慕迪系列/视频（慕迪系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/视频（满月系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/满月系列/视频（满月系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-ruilan",
-            "name": "瑞岚系列",
+            "id": "jijian-moer",
+            "name": "摩尔系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/4.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/视频（瑞岚系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/瑞岚系列/视频（瑞岚系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/视频（摩尔系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/摩尔系列/视频（摩尔系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-songjian",
-            "name": "松涧系列",
+            "id": "jijian-tina",
+            "name": "缇娜系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/4.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/3.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/视频（松涧系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/松涧系列/视频（松涧系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/视频（缇娜系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/缇娜系列/视频（缇娜系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-songyun",
-            "name": "宋韵系列",
+            "id": "jijian-yafan",
+            "name": "雅梵系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/3.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/4.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/2.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/视频（宋韵系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/宋韵系列/视频（宋韵系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/视频（雅梵系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/雅梵系列/视频（雅梵系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-younuo",
-            "name": "优诺系列",
+            "id": "jijian-yien",
+            "name": "怡恩系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/3.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/4.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/视频（优诺系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/优诺系列/视频（优诺系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/视频（怡恩系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/怡恩系列/视频（怡恩系列）.mp4"
               }
             ]
           },
           {
-            "id": "qingshe-yusen",
-            "name": "屿森系列",
+            "id": "jijian-zhimei",
+            "name": "至美系列",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/首图.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/1.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/2.jpg",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/3.jpg"
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/首图.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/1.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/2.jpg",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/3.jpg"
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/视频（屿森系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/轻奢风/屿森系列/视频（屿森系列）.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/视频（至美系列）.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/产品/极简风/至美系列/视频（至美系列）.mp4"
               }
             ]
           }
@@ -1386,8 +1436,7 @@
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/6.JPG"
             ],
             "videos": [
-              {
-              }
+              {}
             ]
           }
         ]
