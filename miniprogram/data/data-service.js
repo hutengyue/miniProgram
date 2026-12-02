@@ -1,50 +1,67 @@
-// 数据服务：统一入口，从阿里云 OSS 远程加载 JSON
+// 远程数据统一入口：合并并发请求，短期复用内存数据。
 var REMOTE_URL = 'https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/site-data.json'
+var CACHE_TTL = 5 * 60 * 1000
+var cachedData = null
+var fetchedAt = 0
+var pending = null
+
+function clone(data) {
+  return data == null ? null : JSON.parse(JSON.stringify(data))
+}
 
 function fetchData(callback) {
-  // 每次都带时间戳绕过 CDN 缓存，确保拿到最新数据
+  if (cachedData && Date.now() - fetchedAt < CACHE_TTL) {
+    callback(clone(cachedData))
+    return
+  }
+  if (pending) {
+    pending.push(callback)
+    return
+  }
+  pending = [callback]
+
+  function finish(data) {
+    var callbacks = pending
+    pending = null
+    callbacks.forEach(function(cb) {
+      cb(clone(data))
+    })
+  }
+
   wx.request({
+    // 保留定期刷新机制，而不是每个页面都绕过缓存。
     url: REMOTE_URL + '?t=' + Date.now(),
     method: 'GET',
     dataType: 'json',
-    success: function (res) {
-      callback(res.data)
+    timeout: 12000,
+    success: function(res) {
+      if (res.statusCode >= 200 && res.statusCode < 300 && res.data && typeof res.data === 'object' && res.data.brand && res.data.products) {
+        cachedData = res.data
+        fetchedAt = Date.now()
+      }
+      finish(cachedData)
     },
-    fail: function (err) {
+    fail: function(err) {
       console.error('远程数据加载失败', err)
-      callback(null)
+      finish(cachedData)
     }
   })
 }
 
 function getBrand(callback) {
-  fetchData(function (data) {
-    callback(data ? data.brand : null)
-  })
+  fetchData(function(data) { callback(data ? data.brand : null) })
 }
-
 function getProducts(callback) {
-  fetchData(function (data) {
-    callback(data ? data.products : null)
-  })
+  fetchData(function(data) { callback(data ? data.products : null) })
 }
-
 function getCases(callback) {
-  fetchData(function (data) {
-    callback(data ? data.cases : null)
-  })
+  fetchData(function(data) { callback(data ? data.cases : null) })
 }
-
 function getContact(callback) {
-  fetchData(function (data) {
-    callback(data ? data.contact : null)
-  })
+  fetchData(function(data) { callback(data ? data.contact : null) })
 }
-
 function getHomeSlides(callback) {
-  fetchData(function (data) {
-    callback(data ? data.homeSlides : null)
-  })
+  fetchData(function(data) { callback(data ? data.homeSlides : null) })
 }
 
 module.exports = {

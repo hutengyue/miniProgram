@@ -5,7 +5,7 @@
   bottom: 0;
   height: 130rpx;
   padding-bottom: env(safe-area-inset-bottom);
-  background-color: #0A0A0A;
+  background-color: #191816;
   z-index: 999;
   transition: background-color 0.3s ease;
 }
@@ -89,3 +89,17 @@
 .tab-item.active .tab-underline {
   opacity: 1;
 }
+
+/* 像展厅导览标牌，使用细线和低饱和香槟色。 */
+.tab-bar { height: 112rpx; background-color: #191816; }
+.tab-bar.tab-bar-transparent { background-color: transparent; background-image: linear-gradient(180deg, rgba(19,18,16,.04), rgba(19,18,16,.40)); }
+.tab-bar-border { height: 1rpx; background: #484137; }
+.tab-bar-transparent .tab-bar-border { height: 1rpx; background: rgba(255,253,248,.18); }
+.tab-item { position: relative; }
+.tab-text { font-size: 20rpx; letter-spacing: 2rpx; color: #A19B90; margin-top: 7rpx; }
+.tab-item.active .tab-text { color: #DDC9A8; }
+.tab-bar-transparent .tab-text { color: #DED7CE; }
+.tab-bar-transparent .tab-item.active .tab-text { color: #FFFDF8; }
+.tab-underline { bottom: auto; top: 0; height: 2rpx; width: 30rpx; border-radius: 0; background: #DDC9A8; }
+
+.tab-bar-inner { height: 112rpx; padding-bottom: 0; }

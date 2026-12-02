@@ -1,5 +1,6 @@
 var dataService = require('../../data/data-service.js')
 var imageLoader = require('../../behaviors/image-loader.js')
+var thumbnail = require('../../data/image-utils.js').thumbnail
 
 Page({
   behaviors: [imageLoader],
@@ -32,7 +33,7 @@ Page({
           id: communities[i].id,
           name: communities[i].name,
           products: rooms.map(function(r) {
-            return { id: r.id, name: r.name, image: r.cover }
+            return { id: r.id, name: r.name, image: r.cover, thumb: thumbnail(r.cover, 1000) }
           })
         }
         if (group.products.length) groups.push(group)
@@ -85,7 +86,9 @@ Page({
     return {
       communities: communities,
       activeCommunityId: activeId,
-      activeRooms: activeRooms
+      activeRooms: activeRooms.map(function(room) {
+        return { id: room.id, cover: room.cover, thumb: thumbnail(room.cover, 1100) }
+      })
     }
   },
 

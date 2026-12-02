@@ -9,7 +9,7 @@
   ],
   "window": {
     "navigationStyle": "custom",
-    "backgroundColor": "#0A0A0A"
+    "backgroundColor": "#191816"
   },
   "style": "v2",
   "sitemapLocation": "sitemap.json",
@@ -17,7 +17,7 @@
     "custom": true,
     "color": "rgba(255, 255, 255, 0.5)",
     "selectedColor": "#FFFFFF",
-    "backgroundColor": "#0A0A0A",
+    "backgroundColor": "#191816",
     "borderStyle": "black",
     "list": [
       { "pagePath": "pages/home/home", "text": "首页" },

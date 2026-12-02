@@ -2,8 +2,8 @@
 .cases-page {
   width: 100%;
   min-height: 100vh;
-  background-color: #0A0A0A;
-  background-image: radial-gradient(140% 55% at 50% 0%, rgba(201, 169, 98, 0.08) 0%, rgba(10, 10, 10, 0) 62%);
+  background-color: #191816;
+  background-image: radial-gradient(140% 55% at 50% 0%, rgba(187, 161, 124, 0.08) 0%, rgba(25, 24, 22, 0) 62%);
 }
 
 .cases-scroll {
@@ -23,7 +23,7 @@
   width: fit-content;
   padding: 6rpx;
   background: rgba(255, 255, 255, 0.05);
-  border: 1rpx solid rgba(201, 169, 98, 0.22);
+  border: 1rpx solid rgba(187, 161, 124, 0.22);
   border-radius: 44rpx;
 }
 
@@ -34,9 +34,9 @@
   bottom: 6rpx;
   left: 6rpx;
   width: calc((100% - 12rpx) / 3);
-  background: linear-gradient(135deg, #E6CB86 0%, #C9A962 50%, #AE8B4A 100%);
+  background: linear-gradient(135deg, #D9C4A1 0%, #BBA17C 50%, #9D8464 100%);
   border-radius: 38rpx;
-  box-shadow: 0 6rpx 18rpx rgba(201, 169, 98, 0.35);
+  box-shadow: 0 6rpx 18rpx rgba(187, 161, 124, 0.35);
   transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
@@ -54,7 +54,7 @@
 }
 
 .module-tab.active {
-  color: #141414;
+  color: #24221F;
   font-weight: 600;
 }
 
@@ -77,7 +77,7 @@
 }
 
 .community-tab.active {
-  color: #E8D5A4;
+  color: #DDC9A8;
 }
 
 .community-tab.active::after {
@@ -88,7 +88,7 @@
   width: 36rpx;
   height: 3rpx;
   border-radius: 2rpx;
-  background: linear-gradient(90deg, #E6CB86, #AE8B4A);
+  background: linear-gradient(90deg, #D9C4A1, #9D8464);
   transform: translateX(-50%);
 }
 
@@ -131,7 +131,7 @@
 .group-img {
   width: 100%;
   height: 400rpx;
-  background: #141414;
+  background: #24221F;
   border-radius: 4rpx;
   display: block;
   opacity: 0;
@@ -145,19 +145,6 @@
 }
 
 /* 金色序号：编辑排版感 */
-.img-index {
-  position: absolute;
-  top: 16rpx;
-  left: 16rpx;
-  padding: 6rpx 14rpx;
-  font-family: "Songti SC", "STSong", "SimSun", serif;
-  font-size: 22rpx;
-  color: #E6CB86;
-  letter-spacing: 2rpx;
-  background: rgba(10, 10, 10, 0.55);
-  border: 1rpx solid rgba(201, 169, 98, 0.35);
-  border-radius: 4rpx;
-}
 
 /* 房间卡片点击反馈 */
 .room-hover {
@@ -182,11 +169,11 @@
 }
 
 .head-line-left {
-  background: linear-gradient(90deg, rgba(201, 169, 98, 0), rgba(201, 169, 98, 0.8));
+  background: linear-gradient(90deg, rgba(187, 161, 124, 0), rgba(187, 161, 124, 0.8));
 }
 
 .head-line-right {
-  background: linear-gradient(90deg, rgba(201, 169, 98, 0.8), rgba(201, 169, 98, 0));
+  background: linear-gradient(90deg, rgba(187, 161, 124, 0.8), rgba(187, 161, 124, 0));
 }
 
 .head-center {
@@ -200,17 +187,11 @@
   font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 32rpx;
   font-weight: 600;
-  color: #F2E9D8;
+  color: #F4EEE4;
   letter-spacing: 8rpx;
   padding-left: 8rpx;
 }
 
-.product-group-en {
-  margin-top: 10rpx;
-  font-size: 18rpx;
-  color: rgba(201, 169, 98, 0.75);
-  letter-spacing: 6rpx;
-}
 
 .product-grid {
   display: flex;
@@ -223,7 +204,7 @@
   width: calc(50% - 12rpx);
   margin-bottom: 28rpx;
   background: rgba(255, 255, 255, 0.03);
-  border: 1rpx solid rgba(201, 169, 98, 0.16);
+  border: 1rpx solid rgba(187, 161, 124, 0.16);
   border-radius: 4rpx;
   overflow: hidden;
 }
@@ -231,13 +212,13 @@
 .product-img-wrap {
   width: 100%;
   overflow: hidden;
-  background: #141414;
+  background: #24221F;
 }
 
 .product-img {
   width: 100%;
   height: 441rpx;
-  background: #141414;
+  background: #24221F;
   display: block;
   opacity: 0;
   transform: scale(1.03);
@@ -278,7 +259,7 @@
   width: 100%;
   border-radius: 4rpx;
   overflow: hidden;
-  background: #141414;
+  background: #24221F;
 }
 
 /* 底部暗渐变，增强电影感 */
@@ -289,7 +270,7 @@
   right: 0;
   bottom: 0;
   height: 40%;
-  background: linear-gradient(180deg, rgba(10, 10, 10, 0) 0%, rgba(10, 10, 10, 0.55) 100%);
+  background: linear-gradient(180deg, rgba(25, 24, 22, 0) 0%, rgba(25, 24, 22, 0.55) 100%);
   z-index: 1;
   pointer-events: none;
 }
@@ -301,7 +282,7 @@
 .video-poster {
   width: 100%;
   height: 588rpx;
-  background: #141414;
+  background: #24221F;
   display: block;
   opacity: 0;
   transition: opacity 0.5s ease-out;
@@ -320,19 +301,19 @@
   z-index: 2;
   width: 92rpx;
   height: 92rpx;
-  background: rgba(10, 10, 10, 0.35);
+  background: rgba(25, 24, 22, 0.35);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2rpx solid rgba(230, 203, 134, 0.85);
-  box-shadow: 0 0 24rpx rgba(201, 169, 98, 0.25), inset 0 0 12rpx rgba(201, 169, 98, 0.12);
+  border: 2rpx solid rgba(217, 196, 161, 0.85);
+  box-shadow: 0 0 24rpx rgba(187, 161, 124, 0.25), inset 0 0 12rpx rgba(187, 161, 124, 0.12);
 }
 
 .play-triangle {
   width: 0;
   height: 0;
-  border-left: 26rpx solid #E6CB86;
+  border-left: 26rpx solid #D9C4A1;
   border-top: 15rpx solid transparent;
   border-bottom: 15rpx solid transparent;
   margin-left: 8rpx;
@@ -350,7 +331,7 @@
   width: 48rpx;
   height: 2rpx;
   margin-bottom: 24rpx;
-  background: linear-gradient(90deg, rgba(201, 169, 98, 0), rgba(201, 169, 98, 0.8), rgba(201, 169, 98, 0));
+  background: linear-gradient(90deg, rgba(187, 161, 124, 0), rgba(187, 161, 124, 0.8), rgba(187, 161, 124, 0));
 }
 
 .empty-text {
@@ -363,3 +344,33 @@
 .cases-bottom-space {
   height: 180rpx;
 }
+
+/* 建筑杂志式案例页。 */
+.cases-page { background-image: none; }
+.module-tabs-wrap { padding: 0 36rpx 16rpx; }
+.module-tabs { width: 100%; padding: 0; border: 0; border-bottom: 1rpx solid #4B443B; border-radius: 0; background: transparent; }
+.seg-slider { bottom: 0; top: auto; left: 0; width: calc(100% / 3); height: 3rpx; border-radius: 0; background: #C5AE90; box-shadow: none; }
+.module-tab { padding: 20rpx 0 24rpx; font-size: 26rpx; letter-spacing: 3rpx; color: #A19B90; }
+.module-tab.active { color: #F4EEE4; font-weight: 400; }
+.community-tabs { padding: 14rpx 36rpx; }
+.community-tab { font-size: 25rpx; margin-right: 28rpx; letter-spacing: 1rpx; }
+.community-tab.active::after { background: #C5AE90; height: 2rpx; }
+.address-group { padding: 20rpx 36rpx; }
+.group-img-item, .group-img-item:first-child { width: calc(44% - 8rpx); margin-bottom: 16rpx; }
+.group-img-item:nth-child(4n+1), .group-img-item:nth-child(4n+4) { width: calc(56% - 8rpx); }
+.group-img-item:last-child:nth-child(odd) { width: 100%; }
+.group-img, .group-img-item:first-child .group-img { height: 340rpx; border-radius: 0; }
+.group-img-item:nth-child(4n+3) .group-img, .group-img-item:nth-child(4n+4) .group-img { height: 380rpx; }
+.group-img-item:last-child:nth-child(odd) .group-img { height: 360rpx; }
+.product-group-head { justify-content: flex-start; padding: 40rpx 36rpx 0; }
+.head-line { display: none; }
+.head-center { align-items: flex-start; padding: 0; }
+.product-group-name { padding: 0; font-weight: 400; font-size: 38rpx; letter-spacing: 3rpx; }
+.product-grid { padding: 24rpx 36rpx 0; }
+.product-item { width: calc(50% - 8rpx); background: transparent; border: 0; border-radius: 0; margin-bottom: 22rpx; display: flex; flex-direction: column; }
+.product-img { height: 350rpx; }
+.product-name { flex: 1; text-align: left; padding: 14rpx 0 18rpx; border-bottom: 1rpx solid #4B443B; font-size: 25rpx; letter-spacing: 1rpx; line-height: 1.5; }
+.video-cover { border-radius: 0; }
+.video-play-btn { border: 1rpx solid #DDC9A8; box-shadow: none; }
+
+.cases-bottom-space { height: calc(140rpx + env(safe-area-inset-bottom)); }

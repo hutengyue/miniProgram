@@ -2,8 +2,8 @@
 .detail-page {
   width: 100%;
   min-height: 100vh;
-  background-color: #0A0A0A;
-  background-image: radial-gradient(140% 55% at 50% 0%, rgba(201, 169, 98, 0.08) 0%, rgba(10, 10, 10, 0) 62%);
+  background-color: #191816;
+  background-image: radial-gradient(140% 55% at 50% 0%, rgba(187, 161, 124, 0.08) 0%, rgba(25, 24, 22, 0) 62%);
 }
 
 .detail-scroll {
@@ -22,23 +22,16 @@
   font-family: "Songti SC", "STSong", "SimSun", serif;
   font-size: 40rpx;
   font-weight: 600;
-  color: #F2E9D8;
+  color: #F4EEE4;
   letter-spacing: 6rpx;
   padding-left: 6rpx;
 }
 
-.detail-id {
-  font-size: 20rpx;
-  color: rgba(201, 169, 98, 0.75);
-  letter-spacing: 4rpx;
-  margin-top: 12rpx;
-  text-transform: uppercase;
-}
 
 .detail-line {
   width: 48rpx;
   height: 2rpx;
-  background: linear-gradient(90deg, rgba(201, 169, 98, 0), #C9A962, rgba(201, 169, 98, 0));
+  background: linear-gradient(90deg, rgba(187, 161, 124, 0), #BBA17C, rgba(187, 161, 124, 0));
   margin-top: 24rpx;
 }
 
@@ -55,7 +48,7 @@
   width: fit-content;
   padding: 6rpx;
   background: rgba(255, 255, 255, 0.05);
-  border: 1rpx solid rgba(201, 169, 98, 0.22);
+  border: 1rpx solid rgba(187, 161, 124, 0.22);
   border-radius: 44rpx;
 }
 
@@ -66,9 +59,9 @@
   bottom: 6rpx;
   left: 6rpx;
   width: calc((100% - 12rpx) / 2);
-  background: linear-gradient(135deg, #E6CB86 0%, #C9A962 50%, #AE8B4A 100%);
+  background: linear-gradient(135deg, #D9C4A1 0%, #BBA17C 50%, #9D8464 100%);
   border-radius: 38rpx;
-  box-shadow: 0 6rpx 18rpx rgba(201, 169, 98, 0.35);
+  box-shadow: 0 6rpx 18rpx rgba(187, 161, 124, 0.35);
   transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
@@ -86,7 +79,7 @@
 }
 
 .module-tab.active {
-  color: #141414;
+  color: #24221F;
   font-weight: 600;
 }
 
@@ -109,7 +102,7 @@
   width: 100%;
   display: block;
   margin-bottom: 24rpx;
-  background: #141414;
+  background: #24221F;
   border-radius: 4rpx;
   opacity: 0;
   transition: opacity 0.5s ease-out;
@@ -137,7 +130,7 @@
   width: 100%;
   border-radius: 4rpx;
   overflow: hidden;
-  background: #141414;
+  background: #24221F;
 }
 
 /* 底部暗渐变，增强电影感 */
@@ -148,7 +141,7 @@
   right: 0;
   bottom: 0;
   height: 40%;
-  background: linear-gradient(180deg, rgba(10, 10, 10, 0) 0%, rgba(10, 10, 10, 0.55) 100%);
+  background: linear-gradient(180deg, rgba(25, 24, 22, 0) 0%, rgba(25, 24, 22, 0.55) 100%);
   z-index: 1;
   pointer-events: none;
 }
@@ -160,7 +153,7 @@
 .video-poster {
   width: 100%;
   height: 560rpx;
-  background: #141414;
+  background: #24221F;
   display: block;
   opacity: 0;
   transition: opacity 0.5s ease-out;
@@ -179,19 +172,19 @@
   z-index: 2;
   width: 92rpx;
   height: 92rpx;
-  background: rgba(10, 10, 10, 0.35);
+  background: rgba(25, 24, 22, 0.35);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2rpx solid rgba(230, 203, 134, 0.85);
-  box-shadow: 0 0 24rpx rgba(201, 169, 98, 0.25), inset 0 0 12rpx rgba(201, 169, 98, 0.12);
+  border: 2rpx solid rgba(217, 196, 161, 0.85);
+  box-shadow: 0 0 24rpx rgba(187, 161, 124, 0.25), inset 0 0 12rpx rgba(187, 161, 124, 0.12);
 }
 
 .play-triangle {
   width: 0;
   height: 0;
-  border-left: 26rpx solid #E6CB86;
+  border-left: 26rpx solid #D9C4A1;
   border-top: 15rpx solid transparent;
   border-bottom: 15rpx solid transparent;
   margin-left: 8rpx;
@@ -220,3 +213,19 @@
   color: rgba(255, 255, 255, 0.35);
   letter-spacing: 4rpx;
 }
+
+/* 产品档案以实拍为主，取消厚重装饰。 */
+.detail-page { background-image: none; }
+.detail-header { align-items: flex-start; padding: 50rpx 36rpx 34rpx; }
+.detail-name { font-size: 52rpx; font-weight: 400; padding: 0; letter-spacing: 3rpx; margin-top: 12rpx; line-height: 1.4; }
+.detail-line { width: 100%; height: 1rpx; background: #4B443B; }
+.module-tabs-wrap { padding: 0 36rpx 28rpx; }
+.module-tabs { width: 100%; padding: 0; background: transparent; border: 0; border-radius: 0; border-bottom: 1rpx solid #4B443B; }
+.seg-slider { top: auto; bottom: 0; left: 0; width: 50%; height: 3rpx; border-radius: 0; background: #C5AE90; box-shadow: none; }
+.module-tab { padding: 18rpx 0; color: #A19B90; }
+.module-tab.active { color: #F4EEE4; font-weight: 400; }
+.image-module { padding: 0 24rpx 20rpx; }
+.detail-img { border-radius: 0; margin-bottom: 18rpx; }
+.video-cover { border-radius: 0; }
+.video-play-btn { border: 1rpx solid #DDC9A8; box-shadow: none; }
+.detail-bottom-space { height: 48rpx; }

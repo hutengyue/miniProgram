@@ -8,6 +8,7 @@ Page({
     brand: {},
     statusBarHeight: 20,
     swiperIndex: 0,
+    pageVisible: false,
     slides: []
   },
 
@@ -16,25 +17,24 @@ Page({
     var that = this
     var sysInfo = wx.getSystemInfoSync()
     that.setData({ statusBarHeight: sysInfo.statusBarHeight || 20 })
-    dataService.getBrand(function(brand) {
-      if (brand) {
-        that.setData({ brand: brand })
-      }
-    })
-    dataService.getHomeSlides(function(slides) {
-      if (slides && slides.length) {
-        that.setData({ slides: slides })
-      }
+    dataService.fetchData(function(data) {
+      if (!data) return
+      that.setData({ brand: data.brand || {}, slides: data.homeSlides || [] })
     })
   },
 
   onShow: function() {
+    this.setData({ pageVisible: true })
     if (typeof this.getTabBar === 'function' && this.getTabBar()) {
       this.getTabBar().setData({
         selected: 0,
         transparent: true
       })
     }
+  },
+
+  onHide: function() {
+    this.setData({ pageVisible: false })
   },
 
   onSwiperChange: function(e) {

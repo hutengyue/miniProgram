@@ -1,26 +1,40 @@
-// 图片加载 Behavior：统一提供 fade-in 图片加载状态管理
-// 每个引入此 behavior 的页面自动拥有：
-//   data.loadedImages  — 已加载图片标记表
-//   onImgLoad(e)       — image 的 bindload 处理器
-//   onImgError(e)      — image 的 binderror 处理器（失败也让图片可见，避免 opacity:0 卡死）
+// 图片加载状态：合并同一帧的回调，避免连续向渲染层发送完整状态表。
 module.exports = Behavior({
   data: {
-    loadedImages: {}
+    loadedImages: {},
+    failedThumbs: {}
+  },
+  lifetimes: {
+    detached: function() {
+      if (this._imageFlushTimer) clearTimeout(this._imageFlushTimer)
+    }
   },
   methods: {
     onImgLoad: function(e) {
       var src = e.currentTarget.dataset.src
-      if (!src) return
-      var loadedImages = Object.assign({}, this.data.loadedImages)
-      loadedImages[src] = true
-      this.setData({ loadedImages: loadedImages })
+      if (!src || this.data.loadedImages[src]) return
+      this._pendingImages = this._pendingImages || {}
+      this._pendingImages[src] = true
+      if (this._imageFlushTimer) return
+      var that = this
+      this._imageFlushTimer = setTimeout(function() {
+        that._imageFlushTimer = null
+        var changes = that._pendingImages
+        that._pendingImages = null
+        that.setData({ loadedImages: Object.assign({}, that.data.loadedImages, changes) })
+      }, 16)
     },
     onImgError: function(e) {
       var src = e.currentTarget.dataset.src
-      if (!src) return
-      var loadedImages = Object.assign({}, this.data.loadedImages)
-      loadedImages[src] = true
-      this.setData({ loadedImages: loadedImages })
+      var thumb = e.currentTarget.dataset.thumb
+      // OSS 缩略图不可用时自动回退原图（每张只回退一次）。
+      if (src && thumb && thumb !== src && !this.data.failedThumbs[src]) {
+        var failed = Object.assign({}, this.data.failedThumbs)
+        failed[src] = true
+        this.setData({ failedThumbs: failed })
+        return
+      }
+      this.onImgLoad(e)
     }
   }
 })

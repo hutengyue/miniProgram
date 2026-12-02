@@ -1,5 +1,6 @@
 var dataService = require('../../data/data-service.js')
 var imageLoader = require('../../behaviors/image-loader.js')
+var thumbnail = require('../../data/image-utils.js').thumbnail
 
 Page({
   behaviors: [imageLoader],
@@ -20,6 +21,12 @@ Page({
       if (!products) return
       var categories = products.categories
       var sections = that.buildSections(categories)
+      sections.forEach(function(section) {
+        section.bannerThumb = thumbnail(section.bannerImage, 1100)
+        ;(section.products || []).forEach(function(product) {
+          product.coverThumb = thumbnail(product.images && product.images[0], 800)
+        })
+      })
       // 保存原始数据用于搜索过滤
       that._allSections = JSON.parse(JSON.stringify(sections))
       var firstSection = sections[0]
@@ -61,7 +68,7 @@ Page({
 
   filterSections: function(keyword) {
     var kw = keyword ? keyword.trim() : ''
-    var all = this._allSections
+    var all = this._allSections || []
     if (!kw) return all
     var lower = kw.toLowerCase()
     var result = []

@@ -90,12 +90,11 @@
     <view class="sec sec-contact" wx:if="{{contact.wechatQr || contact.phone}}">
       <view class="sec-header">
         <view class="sec-title">联系我们</view>
-        <view class="sec-subtitle">CONTACT US</view>
         <view class="sec-line"></view>
       </view>
 
       <view class="contact-qr-wrap">
-        <image class="contact-qr {{loadedImages[contact.wechatQr] ? 'img-loaded' : ''}}" src="{{contact.wechatQr}}" mode="widthFix"
+        <image class="contact-qr {{loadedImages[contact.wechatQr] ? 'img-loaded' : ''}}" src="{{contact.wechatQr}}" mode="widthFix" lazy-load="{{true}}"
           show-menu-by-longpress="{{true}}" bindload="onImgLoad" binderror="onImgError" data-src="{{contact.wechatQr}}"></image>
       </view>
 
@@ -109,7 +108,6 @@
     <view class="sec sec-social" wx:if="{{contact.socialAccounts.length}}">
       <view class="sec-header">
         <view class="sec-title">关注官方账号</view>
-        <view class="sec-subtitle">FOLLOW US</view>
         <view class="sec-line"></view>
       </view>
       <view class="social-list">

@@ -1,9 +1,9 @@
 {
   "navigationStyle": "default",
   "navigationBarTitleText": "案例鉴赏",
-  "navigationBarBackgroundColor": "#0A0A0A",
+  "navigationBarBackgroundColor": "#191816",
   "navigationBarTextStyle": "white",
-  "backgroundColor": "#0A0A0A",
+  "backgroundColor": "#191816",
   "enableShareAppMessage": true,
   "enableShareTimeline": true
 }

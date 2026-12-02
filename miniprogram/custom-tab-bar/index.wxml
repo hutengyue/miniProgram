@@ -1,6 +1,6 @@
-<view class="tab-bar {{transparent ? 'tab-bar-transparent' : ''}}" style="padding-bottom: {{safeBottom}}px">
+<view class="tab-bar {{transparent ? 'tab-bar-transparent' : ''}}" style="height: calc(112rpx + {{safeBottom}}px); padding-bottom: {{safeBottom}}px">
   <view class="tab-bar-border"></view>
-  <view class="tab-bar-inner" style="padding-bottom: {{safeBottom / 2}}px">
+  <view class="tab-bar-inner">
     <view class="tab-item {{selected === index ? 'active' : ''}}"
           wx:for="{{list}}"
           wx:key="index"
@@ -9,9 +9,9 @@
           hover-class="tab-item-hover"
           hover-stay-time="100">
       <view class="tab-icon-wrap">
-        <van-icon name="{{item.icon}}" size="19px" color="{{selected === index ? '#FFFFFF' : 'rgba(255,255,255,0.42)'}}" />
+        <van-icon name="{{item.icon}}" size="18px" color="{{selected === index ? (transparent ? '#FFFDF8' : '#DDC9A8') : (transparent ? '#DED7CE' : '#A19B90')}}" />
       </view>
-      <text class="tab-text">{{item.text}}</text>
+      <text class="tab-text">{{item.text}}</text><view class="tab-underline"></view>
     </view>
   </view>
 </view>

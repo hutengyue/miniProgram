@@ -9,3 +9,24 @@ page {
 view, text {
   box-sizing: border-box;
 }
+
+/* 统一展厅视觉语言：石墨、象牙、低饱和金属色。 */
+page {
+  background-color: #191816;
+  color: #F4EEE4;
+}
+.collection-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 40rpx 36rpx 30rpx;
+}
+.editorial-title {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 52rpx;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 5rpx;
+  color: #F4EEE4;
+  margin-top: 0;
+}

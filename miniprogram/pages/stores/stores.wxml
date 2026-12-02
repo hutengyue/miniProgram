@@ -4,8 +4,7 @@
     <!-- 联系我们 -->
     <view class="sec sec-contact">
       <view class="sec-header">
-        <view class="sec-title">联系我们</view>
-        <view class="sec-subtitle">CONTACT US</view>
+        <view class="sec-title">专属定制咨询</view>
         <view class="sec-line"></view>
       </view>
 
@@ -26,6 +25,7 @@
         <view class="address-detail">{{contact.address.detail}}</view>
       </view>
 
+      <view class="contact-service-label">长按二维码添加微信</view>
       <!-- 微信二维码 -->
       <view class="contact-qr-wrap">
         <image class="contact-qr {{loadedImages[contact.wechatQr] ? 'img-loaded' : ''}}"
@@ -45,7 +45,6 @@
     <view class="sec sec-social">
       <view class="sec-header">
         <view class="sec-title">关注官方账号</view>
-        <view class="sec-subtitle">FOLLOW US</view>
         <view class="sec-line"></view>
       </view>
 

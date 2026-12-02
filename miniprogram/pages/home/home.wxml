@@ -9,9 +9,10 @@
     <swiper-item class="swiper-item" wx:for="{{slides}}" wx:key="id">
       <view class="slide">
         <video
-          wx:if="{{item.video}}"
+          wx:if="{{item.video && index === swiperIndex && pageVisible}}"
           class="slide-video-bg"
           src="{{item.video}}"
+          poster="{{item.image}}"
           autoplay="{{true}}"
           muted="{{true}}"
           loop="{{true}}"
@@ -21,7 +22,7 @@
           show-progress="{{false}}"
           enable-progress-gesture="{{false}}"
           object-fit="cover"></video>
-        <image wx:else class="slide-bg {{loadedImages[item.image] ? 'img-loaded' : ''}}" src="{{item.image}}" mode="aspectFill" bindload="onImgLoad" binderror="onImgError" data-src="{{item.image}}"></image>
+        <image wx:elif="{{item.image && (index === swiperIndex || index === swiperIndex + 1 || index === swiperIndex - 1)}}" class="slide-bg {{loadedImages[item.image] ? 'img-loaded' : ''}}" src="{{item.image}}" mode="aspectFill" bindload="onImgLoad" binderror="onImgError" data-src="{{item.image}}"></image>
         <view class="slide-overlay"></view>
         <view class="slide-content">
           <view class="hero-text">
@@ -33,11 +34,11 @@
           </view>
           <view class="cta-wrapper">
             <view class="cta-btn" data-tab="{{item.tabPath}}" bindtap="onExplore" hover-class="cta-hover">
-              <text class="cta-text">{{item.buttonText}}</text>
+              <text class="cta-text">{{item.buttonText}}</text><text class="cta-arrow">↗</text>
             </view>
           </view>
-          <view class="scroll-hint">
-            <view class="scroll-arrow"></view>
+          <view class="slide-footer">
+            <view class="slide-progress"><view wx:for="{{slides}}" wx:for-item="chapter" wx:for-index="chapterIndex" wx:key="id" class="progress-segment {{chapterIndex === index ? 'current' : ''}}"></view></view>
           </view>
         </view>
       </view>

@@ -1,7 +1,10 @@
 <view class="products-page">
+  <view class="collection-heading">
+    <view class="editorial-title">卫浴臻选</view>
+  </view>
   <view class="search-section">
     <view class="search-box">
-      <input class="search-input" placeholder="请输入产品关键词" placeholder-class="search-placeholder" value="{{searchKeyword}}" bindinput="onSearchInput" confirm-type="search" />
+      <input class="search-input" placeholder="探索产品 / 系列" placeholder-class="search-placeholder" value="{{searchKeyword}}" bindinput="onSearchInput" confirm-type="search" />
       <view wx:if="{{searchKeyword}}" class="search-clear" bindtap="onClearSearch">
         <view class="clear-line clear-line-left"></view>
         <view class="clear-line clear-line-right"></view>
@@ -31,13 +34,15 @@
     <scroll-view class="content-area" scroll-y enhanced show-scrollbar="{{false}}" scroll-into-view="{{scrollToId}}" scroll-with-animation bindscroll="onContentScroll">
       <view class="section" id="sec-{{item.id}}" wx:for="{{sections}}" wx:key="id">
         <view class="banner-wrap" wx:if="{{item.bannerImage}}">
-          <image class="banner-img {{loadedImages[item.bannerImage] ? 'img-loaded' : ''}}" src="{{item.bannerImage}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" data-src="{{item.bannerImage}}"></image>
+          <image class="banner-img {{loadedImages[item.bannerImage] ? 'img-loaded' : ''}}" src="{{failedThumbs[item.bannerImage] ? item.bannerImage : item.bannerThumb}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{item.bannerImage}}" data-thumb="{{item.bannerThumb}}"></image>
         </view>
-        <view class="section-title">{{item.name}}</view>
+        <view class="section-title"><text>{{item.name}}</text><text class="section-count">{{item.products.length}} 款</text></view>
         <view class="product-grid" wx:if="{{item.products.length > 0}}">
           <view class="product-card" wx:for="{{item.products}}" wx:for-item="product" wx:key="id" data-id="{{product.id}}" bindtap="onProductTap" hover-class="product-hover">
-            <image class="product-img {{loadedImages[product.images[0]] ? 'img-loaded' : ''}}" src="{{product.images[0]}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{product.images[0]}}"></image>
-            <view class="product-name">{{product.name}}</view>
+            <image class="product-img {{loadedImages[product.images[0]] ? 'img-loaded' : ''}}" src="{{failedThumbs[product.images[0]] ? product.images[0] : product.coverThumb}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{product.images[0]}}" data-thumb="{{product.coverThumb}}"></image>
+            <view class="product-caption">
+              <view class="product-name">{{product.name}}</view>
+            </view>
           </view>
         </view>
         <view class="empty-tip" wx:else>敬请期待</view>

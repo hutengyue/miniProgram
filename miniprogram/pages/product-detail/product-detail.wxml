@@ -5,7 +5,6 @@
       <!-- 产品标题（案例来源不显示） -->
       <view class="detail-header" wx:if="{{showHeader}}">
         <view class="detail-name">{{product.name}}</view>
-        <view class="detail-id">{{product.id}}</view>
         <view class="detail-line"></view>
       </view>
 

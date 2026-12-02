@@ -1,5 +1,8 @@
 <view class="cases-page">
   <scroll-view class="cases-scroll" scroll-y>
+    <view class="collection-heading">
+      <view class="editorial-title">空间鉴赏</view>
+    </view>
 
     <!-- 顶部模块切换：胶囊滑块 -->
     <view class="module-tabs-wrap">
@@ -27,7 +30,7 @@
         <view class="group-grid">
           <view class="group-img-item" wx:for="{{activeRooms}}" wx:key="id"
             data-id="{{item.id}}" bindtap="onRoomTap" hover-class="room-hover">
-            <image class="group-img {{loadedImages[item.cover] ? 'img-loaded' : ''}}" src="{{item.cover}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{item.cover}}"></image>
+            <image class="group-img {{loadedImages[item.cover] ? 'img-loaded' : ''}}" src="{{failedThumbs[item.cover] ? item.cover : item.thumb}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{item.cover}}" data-thumb="{{item.thumb}}"></image>
           </view>
         </view>
         <view class="cases-empty" wx:if="{{activeRooms.length === 0}}">
@@ -43,7 +46,6 @@
           <view class="head-line head-line-left"></view>
           <view class="head-center">
             <view class="product-group-name">{{group.name}}</view>
-            <view class="product-group-en">COLLECTION</view>
           </view>
           <view class="head-line head-line-right"></view>
         </view>
@@ -51,7 +53,7 @@
           <view class="product-item" wx:for="{{group.products}}" wx:key="id"
             data-id="{{item.id}}" bindtap="onRoomTap" hover-class="room-hover">
             <view class="product-img-wrap">
-              <image class="product-img {{loadedImages[item.image] ? 'img-loaded' : ''}}" src="{{item.image}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{item.image}}"></image>
+              <image class="product-img {{loadedImages[item.image] ? 'img-loaded' : ''}}" src="{{failedThumbs[item.image] ? item.image : item.thumb}}" mode="aspectFill" lazy-load="true" bindload="onImgLoad" binderror="onImgError" data-src="{{item.image}}" data-thumb="{{item.thumb}}"></image>
             </view>
             <view class="product-name">{{item.name}}</view>
           </view>
