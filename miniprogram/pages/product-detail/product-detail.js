@@ -103,7 +103,7 @@ Page({
   onShareAppMessage: function() {
     var product = this.data.product || {}
     return {
-      title: 'HESEINT赫世 · ' + (product.name || '产品详情'),
+      title: 'HESEINT 赫世 · ' + (product.name || '产品详情'),
       path: '/pages/product-detail/product-detail?id=' + (product.id || '')
     }
   },
@@ -111,7 +111,7 @@ Page({
   onShareTimeline: function() {
     var product = this.data.product || {}
     return {
-      title: 'HESEINT赫世 · ' + (product.name || '产品详情')
+      title: 'HESEINT 赫世 · ' + (product.name || '产品详情')
     }
   }
 })

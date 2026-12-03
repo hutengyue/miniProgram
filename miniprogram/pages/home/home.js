@@ -52,14 +52,14 @@ Page({
 
   onShareAppMessage: function() {
     return {
-      title: 'LORBN劳宾 · 设计师品牌·定制卫浴',
+      title: 'HESEINT 赫世 · 定制卫浴',
       path: '/pages/home/home'
     }
   },
 
   onShareTimeline: function() {
     return {
-      title: 'LORBN劳宾 · 设计师品牌·定制卫浴'
+      title: 'HESEINT 赫世 · 定制卫浴'
     }
   }
 })

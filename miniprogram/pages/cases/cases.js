@@ -151,14 +151,14 @@ Page({
 
   onShareAppMessage: function() {
     return {
-      title: 'HESEINT赫世 · 实景案例鉴赏',
+      title: 'HESEINT 赫世 · 实景案例鉴赏',
       path: '/pages/cases/cases'
     }
   },
 
   onShareTimeline: function() {
     return {
-      title: 'HESEINT赫世 · 实景案例鉴赏'
+      title: 'HESEINT 赫世 · 实景案例鉴赏'
     }
   }
 })

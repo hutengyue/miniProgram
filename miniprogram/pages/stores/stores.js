@@ -47,14 +47,14 @@ Page({
 
   onShareAppMessage: function() {
     return {
-      title: 'HESEINT赫世 · 联系我们',
+      title: 'HESEINT 赫世 · 联系我们',
       path: '/pages/stores/stores'
     }
   },
 
   onShareTimeline: function() {
     return {
-      title: 'HESEINT赫世 · 联系我们'
+      title: 'HESEINT 赫世 · 联系我们'
     }
   }
 })

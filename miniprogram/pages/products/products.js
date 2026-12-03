@@ -220,14 +220,14 @@ Page({
 
   onShareAppMessage: function() {
     return {
-      title: 'LORBN劳宾 · 定制卫浴产品中心',
+      title: 'HESEINT 赫世 · 定制卫浴产品中心',
       path: '/pages/products/products'
     }
   },
 
   onShareTimeline: function() {
     return {
-      title: 'LORBN劳宾 · 定制卫浴产品中心'
+      title: 'HESEINT 赫世 · 定制卫浴产品中心'
     }
   }
 })

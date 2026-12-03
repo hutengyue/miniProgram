@@ -5,7 +5,6 @@
     "slogan": "设计师品牌·定制卫浴",
     "contactPhone": "13736665499",
     "wechatQr": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/contact.jpg",
-    "brandImage": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1200&q=80",
     "sections": [
       {
         "type": "logo",
@@ -1056,7 +1055,7 @@
           {
             "id": "case-0-room-0",
             "name": "儿子房",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/图文/2026_11_10_13_51_06_IMG_3362.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/图文/儿子房.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/图文/2026_11_10_13_51_06_IMG_3362.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/图文/2026_11_10_13_51_21_IMG_3363.JPG",
@@ -1066,15 +1065,15 @@
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/视频/二楼儿子房.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/视频/二楼儿子房.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/视频/儿子房.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/儿子房/视频/儿子房.mp4"
               }
             ]
           },
           {
             "id": "case-0-room-1",
             "name": "二楼儿子卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼儿子卫/图文/2026_11_10_13_25_13_IMG_3326.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼儿子卫/图文/二楼儿子卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼儿子卫/图文/2026_11_10_13_25_13_IMG_3326.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼儿子卫/图文/2026_11_10_13_25_38_IMG_3327.JPG",
@@ -1094,7 +1093,7 @@
           {
             "id": "case-0-room-2",
             "name": "二楼主卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼主卫/图文/2026_11_10_13_21_29_IMG_3319.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼主卫/图文/二楼主卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼主卫/图文/2026_11_10_13_21_29_IMG_3319.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/二楼主卫/图文/2026_11_10_13_21_42_IMG_3320.JPG",
@@ -1114,7 +1113,7 @@
           {
             "id": "case-0-room-3",
             "name": "父母房",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/父母房/图文/2026_11_10_13_51_43_IMG_3367.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/父母房/图文/父母房.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/父母房/图文/2026_11_10_13_51_43_IMG_3367.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/父母房/图文/2026_11_10_13_51_56_IMG_3368.JPG",
@@ -1134,7 +1133,7 @@
           {
             "id": "case-0-room-4",
             "name": "公卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/公卫/图文/2026_11_10_13_53_29_IMG_3374.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/公卫/图文/公卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/公卫/图文/2026_11_10_13_53_29_IMG_3374.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/公卫/图文/2026_11_10_13_53_38_IMG_3375.JPG",
@@ -1152,7 +1151,7 @@
           {
             "id": "case-0-room-5",
             "name": "三楼茶室卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼茶室卫/图文/2026_11_10_13_27_52_IMG_3333.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼茶室卫/图文/三楼茶室卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼茶室卫/图文/2026_11_10_13_27_52_IMG_3333.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼茶室卫/图文/2026_11_10_13_28_02_IMG_3334.JPG",
@@ -1172,7 +1171,7 @@
           {
             "id": "case-0-room-6",
             "name": "三楼主卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/图文/2026_11_10_13_33_16_IMG_3350.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/图文/三楼主卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/图文/2026_11_10_13_33_16_IMG_3350.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/图文/2026_11_10_13_49_09_IMG_3352.JPG",
@@ -1183,15 +1182,15 @@
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/视频/主卫.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/视频/主卫.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/视频/三楼主卫.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/三楼主卫/视频/三楼主卫.mp4"
               }
             ]
           },
           {
             "id": "case-0-room-7",
             "name": "洗衣房",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/洗衣房/图文/2026_11_10_13_31_43_IMG_3345.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/洗衣房/图文/洗衣房.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/洗衣房/图文/2026_11_10_13_31_43_IMG_3345.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/洗衣房/图文/2026_11_10_13_31_54_IMG_3346.JPG",
@@ -1209,7 +1208,7 @@
           {
             "id": "case-0-room-8",
             "name": "消毒洗手一体卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/消毒洗手一体卫/图文/2026_11_10_13_30_35_IMG_3340.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/消毒洗手一体卫/图文/消毒洗手一体卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/消毒洗手一体卫/图文/2026_11_10_13_30_35_IMG_3340.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/消毒洗手一体卫/图文/2026_11_10_13_30_49_IMG_3341.JPG",
@@ -1227,7 +1226,7 @@
           {
             "id": "case-0-room-9",
             "name": "阳台柜",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/阳台柜/图文/2026_11_10_13_50_06_IMG_3357.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/阳台柜/图文/阳台柜.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/阳台柜/图文/2026_11_10_13_50_06_IMG_3357.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/阳台柜/图文/2026_11_10_13_50_14_IMG_3358.JPG",
@@ -1245,7 +1244,7 @@
           {
             "id": "case-0-room-10",
             "name": "一楼公卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼公卫/图文/2026_11_10_13_17_15_IMG_3311.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼公卫/图文/一楼公卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼公卫/图文/2026_11_10_13_17_15_IMG_3311.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼公卫/图文/2026_11_10_13_17_44_IMG_3312.JPG",
@@ -1266,9 +1265,9 @@
           {
             "id": "case-0-room-11",
             "name": "一楼客卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/首图.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/一楼客卫.JPG",
             "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/首图.JPG",
+              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/6.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/1.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/2.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/天辰誉府/一楼客卫/图文/3.JPG",
@@ -1291,7 +1290,7 @@
           {
             "id": "case-1-room-0",
             "name": "次卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/次卫/图文/2026_11_10_14_57_58_IMG_3406.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/次卫/图文/次卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/次卫/图文/2026_11_10_14_57_58_IMG_3406.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/次卫/图文/2026_11_10_14_58_08_IMG_3407.JPG",
@@ -1307,7 +1306,7 @@
           {
             "id": "case-1-room-1",
             "name": "公卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫/图文/2026_11_10_14_41_15_IMG_3382.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫/图文/公卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫/图文/2026_11_10_14_41_15_IMG_3382.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫/图文/2026_11_10_14_41_26_IMG_3383.JPG",
@@ -1328,7 +1327,7 @@
           {
             "id": "case-1-room-2",
             "name": "公卫1",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/图文/2026_11_10_14_57_13_IMG_3403.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/图文/公卫1.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/图文/2026_11_10_14_57_13_IMG_3403.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/图文/2026_11_10_14_57_20_IMG_3404.JPG",
@@ -1336,15 +1335,15 @@
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/视频/公卫.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/视频/公卫.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/视频/公卫1.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/公卫1/视频/公卫1.mp4"
               }
             ]
           },
           {
             "id": "case-1-room-3",
             "name": "主卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫/图文/2026_11_10_14_48_34_IMG_3390.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫/图文/主卫.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫/图文/2026_11_10_14_48_34_IMG_3390.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫/图文/2026_11_10_14_49_09_IMG_3391.JPG",
@@ -1365,7 +1364,7 @@
           {
             "id": "case-1-room-4",
             "name": "主卫1",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/图文/2026_11_10_14_54_48_IMG_3398.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/图文/主卫1.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/图文/2026_11_10_14_54_48_IMG_3398.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/图文/2026_11_10_14_55_06_IMG_3399.JPG",
@@ -1375,8 +1374,8 @@
             ],
             "videos": [
               {
-                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/视频/主卫.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
-                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/视频/主卫.mp4"
+                "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/视频/主卫1.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
+                "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/梧桐府/主卫1/视频/主卫1.mp4"
               }
             ]
           }
@@ -1389,7 +1388,7 @@
           {
             "id": "case-2-room-0",
             "name": "主卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/主卫/图文/1.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/主卫/图文/首图.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/主卫/图文/1.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/主卫/图文/2.JPG",
@@ -1408,7 +1407,7 @@
           {
             "id": "case-2-room-1",
             "name": "公卫",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/图文/1.JPG",
+            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/图文/首图.JPG",
             "images": [
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/图文/1.JPG",
               "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/图文/2.JPG",
@@ -1421,22 +1420,6 @@
                 "poster": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/视频/公卫.mp4?x-oss-process=video/snapshot,t_1000,f_jpg,m_fast",
                 "url": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/公卫/视频/公卫.mp4"
               }
-            ]
-          },
-          {
-            "id": "case-2-room-2",
-            "name": "测试",
-            "cover": "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/1.JPG",
-            "images": [
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/1.JPG",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/2.JPG",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/3.JPG",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/4.JPG",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/5.JPG",
-              "https://cavalryy.oss-cn-hangzhou.aliyuncs.com/boke/2025/04/12/案例/海州上城/测试/图文/6.JPG"
-            ],
-            "videos": [
-              {}
             ]
           }
         ]

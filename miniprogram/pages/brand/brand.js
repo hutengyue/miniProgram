@@ -46,17 +46,15 @@ Page({
   },
 
   onShareAppMessage: function() {
-    var brand = this.data.brand || {}
     return {
-      title: (brand.brandName || '品牌故事') + ' · ' + (brand.slogan || ''),
-      path: '/pages/brand/brand',
-      imageUrl: brand.brandImage
+      title: 'HESEINT 赫世 · 品牌故事',
+      path: '/pages/brand/brand'
     }
   },
 
   onShareTimeline: function() {
     return {
-      title: (this.data.brand.brandName || 'HESEINT赫世') + ' · 探索美好秩序'
+      title: 'HESEINT 赫世 · 品牌故事'
     }
   }
 })
